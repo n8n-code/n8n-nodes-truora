@@ -55,13 +55,13 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Checks | GET List Checks, POST Create a background check, GET Get Health Dashboard, GET Get Background Check, GET List Check Details |
-| Custom Type | DELETE Delete Custom Type, GET List Score Configurations, POST Create Score Configurations, PUT Update Custom Type |
-| Behavior | POST Report Behavior |
-| Pdf | GET Get PDF, POST Create PDF |
-| Reports | GET List Reports, POST Create Report, GET Get Report, POST Batch Upload |
-| Hooks | GET Lists all hooks, POST Creates a hook subscription, DELETE Deletes hook, PUT Updates hook |
-| Continuous | GET List Continuous Checks, POST Create Continuous Check, GET Get Continuous Check, PUT Update Continuous Check, GET GET V 1 Continuous Checks History |
+| Checks | Get list checks, Post create a background check, Get health dashboard, Get background check, Get list check details |
+| Custom Type | Delete custom type, Get list score configurations, Post create score configurations, Put update custom type |
+| Behavior | Post report behavior |
+| Pdf | Get pdf, Post create pdf |
+| Reports | Get list reports, Post create report, Get report, Post batch upload |
+| Hooks | Get lists all hooks, Post creates a hook subscription, Deletes hook, Put updates hook |
+| Continuous | Get list continuous checks, Post create continuous check, Get continuous check, Put update continuous check, Get v 1 continuous checks history |
 
 ---
 

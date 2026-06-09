@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-truora",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NOTE: This is a preview of the API and it is not considered stable since refinements are still being made",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-truora",
